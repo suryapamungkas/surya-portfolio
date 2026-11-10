@@ -51,23 +51,6 @@ export const predefinedProjects = [
     Github: "https://github.com/suryapamungkas/traveloop",
   },
   {
-    id: "nusa-asset-management",
-    Title: "Nusa Asset Management",
-    Description:
-      "An enterprise-grade Asset Management (EAM) system built with Next.js 16, React 19, TypeScript, and Tailwind CSS. Features multi-branch physical asset tracking, instant QR code generation, PSAK 16 straight-line depreciation, asset mutation workflows, and full PMO governance documentation (PMBOK 7th Edition).",
-    Img: "/nusa-asset-management.png",
-    TechStack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    Features: [
-      "Multi-branch enterprise inventory tracking across regional offices (Jakarta, Surabaya, Medan, Makassar)",
-      "Automated PSAK 16 Straight-Line depreciation engine and real-time book value auditing",
-      "Instant QR code tracking engine and SVG physical barcode/label generator",
-      "Inter-branch asset mutation & transfer lifecycle workflow with tiered approval validation",
-      "Comprehensive PMO governance framework conforming to PMBOK 7th Edition & Agile standards"
-    ],
-    Link: "https://nusa-asset-management.vercel.app",
-    Github: "https://github.com/suryapamungkas/nusa-asset-management",
-  },
-  {
     id: "lexindonesia-legal-platform",
     Title: "LexIndonesia",
     Description:
@@ -85,40 +68,6 @@ export const predefinedProjects = [
     Github: "https://github.com/suryapamungkas/lexindonesia-legal-platform",
   },
   {
-    id: "resilio.id",
-    Title: "Resilio.id",
-    Description:
-      "Indonesia's economic resilience and household financial shock response platform. Built with Next.js 14, TypeScript, and Tailwind CSS, featuring an Early Warning financial health check engine, 6 core resilience pillars, and emergency fund calculators.",
-    Img: "/resilio.id.png",
-    TechStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "FinTech"],
-    Features: [
-      "Early Warning Financial Health Check diagnostic engine powered by React Hook Form & Zod",
-      "Interactive 6-Pillar Economic Resilience grid addressing unemployment, emergency funds, and ethical micro-finance",
-      "Dynamic Emergency Cash Buffer & Micro-Protection calculator with flexible savings milestones",
-      "Crisis Rapid Response 48-hour protocol for unexpected layoffs and predatory lending rescue",
-      "Dual Segment Architecture tailored for Households/Families and Community/B2B gotong-royong funds"
-    ],
-    Link: "https://resilioid.vercel.app",
-    Github: "https://github.com/suryapamungkas/resilio.id",
-  },
-  {
-    id: "vanguard-human-capital",
-    Title: "SDM Unggul",
-    Description:
-      "Indonesian Human Capital & Future Skills edutech platform. Featuring an 8-pillar vocational curriculum, low-bandwidth adaptive mode for 3T regions, interactive video previews, scholarship simulators, and career readiness diagnostic testing.",
-    Img: "/vanguard-human-capital.png",
-    TechStack: ["React", "TypeScript", "Vite", "Tailwind CSS", "EdTech"],
-    Features: [
-      "8-Pillar comprehensive vocational curriculum spanning AI literacy, applied finance, and 3T empowerment",
-      "Adaptive Bandwidth Mode (<5MB audio format & lightweight rendering) for frontier 3T regions",
-      "Interactive Career Readiness Diagnostic Test generating personalized 90-day learning roadmaps",
-      "Full interactive video preview player with chapter scrubbing and audio-only playback",
-      "3T Affirmative Scholarship & CSR subsidy simulator with real-time voucher validation"
-    ],
-    Link: "https://sdm-unggul.vercel.app",
-    Github: "https://github.com/suryapamungkas/vanguard-human-capital",
-  },
-  {
     id: "nusa-decarb",
     Title: "NusaDecarb",
     Description:
@@ -133,23 +82,6 @@ export const predefinedProjects = [
     ],
     Link: "https://nusa-decarb.vercel.app",
     Github: "https://github.com/suryapamungkas/nusa-decarb",
-  },
-  {
-    id: "llm-evaluation-dashboard",
-    Title: "LLM Evaluation Dashboard",
-    Description:
-      "A modern LLM evaluation and prompt engineering dashboard featuring parallel benchmarking, LLM-as-a-Judge grading, Ground Truth verification, and Prompt A/B testing. Built with FastAPI, Streamlit, SQLite, and Docker.",
-    Img: "/llm-evaluation-dashboard.png",
-    TechStack: ["Python", "FastAPI", "Streamlit", "Docker", "SQLite"],
-    Features: [
-      "Parallel multi-LLM benchmarking across leading frontier models (GPT-4o, Gemini)",
-      "Automated LLM-as-a-Judge evaluation with rubric scoring & qualitative reasoning",
-      "Ground Truth verification and prompt versioning with A/B testing workflows",
-      "Interactive real-time metric visualizations powered by Plotly and Streamlit",
-      "Modular microservices architecture fully containerized with Docker Compose"
-    ],
-    Link: "#",
-    Github: "https://github.com/suryapamungkas/llm-evaluation-dashboard",
   },
   {
     id: "trustchain-umkm",
