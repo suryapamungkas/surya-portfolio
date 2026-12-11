@@ -1,19 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.eki.my.id/#Home</loc>
+    <loc>https://suryapamungkas.vercel.app/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.eki.my.id/#About</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.eki.my.id/#Portofolio</loc>
+    <loc>https://suryapamungkas.vercel.app/project/barulagi</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.eki.my.id/#Contact</loc>
+    <loc>https://suryapamungkas.vercel.app/project/adidas-pure-concept</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryapamungkas.vercel.app/project/traveloop</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryapamungkas.vercel.app/project/lexindonesia</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryapamungkas.vercel.app/project/nusadecarb</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryapamungkas.vercel.app/project/trustchain-umkm</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryapamungkas.vercel.app/project/smart-vegetable-detector</loc>
     <priority>0.8</priority>
   </url>
 </urlset>
